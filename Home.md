@@ -9,8 +9,8 @@
 
 ## Documentanciones de ayuda:
 ### Manejos de estados globales
-* Zustand
+*** Zustand**
 https://docs.pmnd.rs/zustand/getting-started/introduction
-* Generador de test en el navegador
+### Generador de test en el navegador
 https://chromewebstore.google.com/detail/katalon-recorder-selenium/ljdobmomdgdljniojadhoplhkpialdid
 ***
